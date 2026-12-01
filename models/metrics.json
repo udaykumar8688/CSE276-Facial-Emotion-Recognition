@@ -1,0 +1,141 @@
+{
+  "accuracy": 0.5522429646140986,
+  "precision_macro": 0.4442721028883413,
+  "recall_macro": 0.4535181047895104,
+  "f1_macro": 0.44103906805804444,
+  "per_class": {
+    "angry": {
+      "precision": 0.39313984168865435,
+      "recall": 0.3034623217922607,
+      "f1_score": 0.3425287356321839,
+      "support": 491
+    },
+    "disgust": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "support": 55
+    },
+    "fear": {
+      "precision": 0.3373493975903614,
+      "recall": 0.1590909090909091,
+      "f1_score": 0.21621621621621623,
+      "support": 528
+    },
+    "happy": {
+      "precision": 0.7973112719751809,
+      "recall": 0.8771331058020477,
+      "f1_score": 0.8353196099674973,
+      "support": 879
+    },
+    "sad": {
+      "precision": 0.33098591549295775,
+      "recall": 0.47474747474747475,
+      "f1_score": 0.3900414937759336,
+      "support": 594
+    },
+    "surprise": {
+      "precision": 0.6968325791855203,
+      "recall": 0.7403846153846154,
+      "f1_score": 0.717948717948718,
+      "support": 416
+    },
+    "neutral": {
+      "precision": 0.5542857142857143,
+      "recall": 0.6198083067092651,
+      "f1_score": 0.5852187028657617,
+      "support": 626
+    }
+  },
+  "confusion_matrix": [
+    [
+      149,
+      0,
+      51,
+      37,
+      182,
+      13,
+      59
+    ],
+    [
+      38,
+      0,
+      5,
+      1,
+      9,
+      0,
+      2
+    ],
+    [
+      79,
+      0,
+      84,
+      32,
+      181,
+      89,
+      63
+    ],
+    [
+      11,
+      0,
+      11,
+      771,
+      26,
+      20,
+      40
+    ],
+    [
+      87,
+      0,
+      34,
+      46,
+      282,
+      6,
+      139
+    ],
+    [
+      4,
+      0,
+      51,
+      30,
+      14,
+      308,
+      9
+    ],
+    [
+      11,
+      0,
+      13,
+      50,
+      158,
+      6,
+      388
+    ]
+  ],
+  "train_samples": 28709,
+  "val_samples": 3589,
+  "test_samples": 3589,
+  "epochs_requested": 25,
+  "epochs_completed": 25,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "augment": false,
+  "class_weight": false,
+  "seed": 42,
+  "class_names": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "sad",
+    "surprise",
+    "neutral"
+  ],
+  "environment": {
+    "python_version": "3.13.7",
+    "tensorflow_version": "2.21.0",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "gpus": [],
+    "timestamp_utc": "2026-12-01T16:26:10.952799+00:00"
+  }
+}

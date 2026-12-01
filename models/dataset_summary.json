@@ -1,0 +1,46 @@
+{
+  "total_samples": 35887,
+  "splits": {
+    "Training": 28709,
+    "PublicTest": 3589,
+    "PrivateTest": 3589
+  },
+  "per_split_class_counts": {
+    "Training": {
+      "angry": 3995,
+      "disgust": 436,
+      "fear": 4097,
+      "happy": 7215,
+      "sad": 4830,
+      "surprise": 3171,
+      "neutral": 4965
+    },
+    "PublicTest": {
+      "angry": 467,
+      "disgust": 56,
+      "fear": 496,
+      "happy": 895,
+      "sad": 653,
+      "surprise": 415,
+      "neutral": 607
+    },
+    "PrivateTest": {
+      "angry": 491,
+      "disgust": 55,
+      "fear": 528,
+      "happy": 879,
+      "sad": 594,
+      "surprise": 416,
+      "neutral": 626
+    }
+  },
+  "overall_class_counts": {
+    "angry": 4953,
+    "disgust": 547,
+    "fear": 5121,
+    "happy": 8989,
+    "sad": 6077,
+    "surprise": 4002,
+    "neutral": 6198
+  }
+}
